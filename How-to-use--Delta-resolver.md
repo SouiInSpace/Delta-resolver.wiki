@@ -30,7 +30,7 @@ We will start by initializing the variables.
 * printf() allows you to write a character string
 * scanf() for enter the character !
 
-Tips : Dont forget to store the entered value with "**"%f",&b**"!!
+Tips : Dont forget to store the entered value with **"%f",&b** !!
 
 ## ⚠️  Very important : ⚠️ 
 
