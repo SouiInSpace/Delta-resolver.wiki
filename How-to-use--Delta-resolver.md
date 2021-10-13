@@ -28,9 +28,9 @@ We will start by initializing the variables.
 
 * In this step we will ask to enter the values of a, b, c
 * printf() allows you to write a character string
-* scanf() for enter the caracter !
+* scanf() for enter the character !
 
-Tips : Dont forget to store the entered value woth "**"%f",&b**"!!
+Tips : Dont forget to store the entered value with "**"%f",&b**"!!
 
 ## ⚠️  Very important : ⚠️ 
 
