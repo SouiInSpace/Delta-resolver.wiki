@@ -34,7 +34,7 @@ Tips : Dont forget to store the entered value with **"%f",&b** !!
 
 ## ⚠️  Very important : ⚠️ 
 
-* If delta is greater than 0 the equation with two solutions "d>0"
+* If delta is higher than 0 the equation with two solutions "d>0"
 * If delta is less than 0 the equation has no solutions
 * If delta is equal 0 the equation has a solutions. "d=0"
 
@@ -42,7 +42,6 @@ So for resolve this is very important tu use "**if()**".
 
 ![if](https://i.ibb.co/5M7nRMn/04.png)
 
-Enjoy !!
-❤️ 
+Enjoy !! ❤️ 
 
 
